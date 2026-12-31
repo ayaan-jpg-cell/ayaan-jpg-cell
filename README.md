@@ -5,6 +5,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## 🚨 Threat Hunting and Incident Response
 
+- **[Honeypot Breach Investigation: MySQL Ransom Attack and RDP Compromise](https://github.com/ayaan-jpg-cell/honeypot-breach-investigation)**
 - **[Threat Hunt: RDP Password Spray to Attempted Data Exfiltration](https://github.com/ayaan-jpg-cell/threat-hunt-rdp-password-spray)**
 - **[Threat Hunt: WordPress Breach Through a PHP Exploit](https://github.com/ayaan-jpg-cell/Community-threat-hunt-report)**
 - **[Incident Response Lab](https://github.com/ayaan-jpg-cell/incident-response-lab)**
