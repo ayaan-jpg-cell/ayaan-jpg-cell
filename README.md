@@ -3,14 +3,29 @@
 I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
 
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/ayaan-jpg-cell/Vulnerability-management-program/blob/main/README.md)**
-- **[Windows 11 DISA STIG Remediations (PowerShell)](https://github.com/ayaan-jpg-cell/ayaan-jpg-cell/tree/main/STIGS)**
-
-## 🚨 Threat Hunting and Security Operations
+## 🚨 Threat Hunting and Incident Response
 
 - **[Threat Hunt: RDP Password Spray to Attempted Data Exfiltration](https://github.com/ayaan-jpg-cell/threat-hunt-rdp-password-spray)**
+- **[Threat Hunt: WordPress Breach Through a PHP Exploit](https://github.com/ayaan-jpg-cell/Community-threat-hunt-report)**
+- **[Incident Response Lab](https://github.com/ayaan-jpg-cell/incident-response-lab)**
+
+## ⚠️ Vulnerability Management and Compliance
+
+- **[Vulnerability Management Program Implementation](https://github.com/ayaan-jpg-cell/Vulnerability-management-program)**
+- **[Windows 11 STIG Audit Report (NIST SP 800-53)](https://github.com/ayaan-jpg-cell/windows11-stig-audit-report)**
+- **[Windows 11 DISA STIG Remediations (PowerShell)](https://github.com/ayaan-jpg-cell/ayaan-jpg-cell/tree/main/STIGS)**
+- **[Vulnerability Assessment Lab (Nmap and OpenVAS)](https://github.com/ayaan-jpg-cell/vulnerability-assessment-lab)**
+
+## 🖥️ SOC and Detection
+
+- **[SOC Simulation Lab (Python)](https://github.com/ayaan-jpg-cell/soc-simulation-lab)**
+- **[Splunk SIEM Lab](https://github.com/ayaan-jpg-cell/splunk-siem-lab)**
+- **[Snort IDS Detection Lab](https://github.com/ayaan-jpg-cell/snort-ids-detection-lab)**
+
+## 🌐 Systems and Networking
+
+- **[Network Security and Active Directory Lab](https://github.com/ayaan-jpg-cell/network-security-active-directory-lab)**
+- **[Home Lab Setup (VirtualBox and Ubuntu)](https://github.com/ayaan-jpg-cell/home-lab-setup)**
 
 <hr/>
 
