@@ -6,11 +6,11 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/ayaan-jpg-cell/Vulnerability-management-program/blob/main/README.md)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+- **[Windows 11 DISA STIG Remediations (PowerShell)](https://github.com/ayaan-jpg-cell/ayaan-jpg-cell/tree/main/STIGS)**
 
 ## 🚨 Threat Hunting and Security Operations
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
+- **[Threat Hunt: RDP Password Spray to Attempted Data Exfiltration](https://github.com/ayaan-jpg-cell/threat-hunt-rdp-password-spray)**
 
 <hr/>
 
